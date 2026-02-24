@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# WordPress Core (downloaded via setup script)
+core/
+wordpress.zip
+
+# Build Artifacts
+build/
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Environment Overrides
+.wp-env.override.json

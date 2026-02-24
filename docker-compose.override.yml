@@ -1,0 +1,10 @@
+version: '3.7'
+services:
+  mysql:
+    image: mariadb:10.6
+    environment:
+      MYSQL_INITDB_SKIP_TZINFO: 1
+  tests-mysql:
+    image: mariadb:10.6
+    environment:
+      MYSQL_INITDB_SKIP_TZINFO: 1

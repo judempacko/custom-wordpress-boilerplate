@@ -1,0 +1,12 @@
+{
+  "core": "./core/wordpress",
+  "plugins": [],
+  "themes": ["."],
+  "port": 8888,
+  "config": {
+    "WP_DEBUG": true
+  },
+  "mappings": {
+    "wp-content/themes/custom-wordpress-boilerplate": "."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "custom-wordpress-boilerplate",
+  "version": "1.0.0",
+  "description": "A custom WordPress block theme",
+  "main": "index.js",
+  "scripts": {
+    "setup": "curl -L -C - -o wordpress.zip https://wordpress.org/latest.zip && unzip -q wordpress.zip -d core",
+    "start": "wp-scripts start",
+    "build": "wp-scripts build",
+    "packages-update": "wp-scripts packages-update",
+    "format": "wp-scripts format",
+    "lint:css": "wp-scripts lint-style",
+    "lint:js": "wp-scripts lint-js",
+    "env": "wp-env"
+  },
+  "keywords": [],
+  "author": "Jude Mpacko",
+  "license": "ISC",
+  "devDependencies": {
+    "@wordpress/env": "^10.0.0",
+    "@wordpress/scripts": "^28.0.0"
+  }
+}
